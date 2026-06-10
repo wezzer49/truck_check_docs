@@ -56,7 +56,7 @@
     <main>
       <article>
         <h1>TruckCheck Privacy Policy</h1>
-        <p class="meta">Last updated: February 27, 2026</p>
+        <p class="meta">Last updated: June 10, 2026</p>
 
         <p>
           This Privacy Policy explains how TruckCheck ("the app") handles
@@ -66,8 +66,18 @@
         <h2>Summary</h2>
         <ul>
           <li>TruckCheck is designed to work locally on your device.</li>
-          <li>We do not run a backend service that stores your personal data.</li>
-          <li>Your records stay on your device unless you export/share them.</li>
+          <li>
+            We do not run a backend service that stores your inspection
+            records.
+          </li>
+          <li>
+            Your inspection records stay on your device unless you
+            export/share them.
+          </li>
+          <li>
+            The app may send crash diagnostics to Firebase Crashlytics so we
+            can diagnose and fix production errors.
+          </li>
         </ul>
 
         <h2>Information Processed by the App</h2>
@@ -82,7 +92,23 @@
         <h2>How Data Is Stored</h2>
         <p>
           Data is stored locally on your device. In the current local-only app
-          model, data is not sent to TruckCheck-operated servers.
+          model, inspection records are not sent to TruckCheck-operated
+          servers.
+        </p>
+
+        <h2>Crash Diagnostics</h2>
+        <p>
+          TruckCheck uses Firebase Crashlytics, a Google/Firebase crash
+          reporting service, to help detect, diagnose, and fix app crashes.
+          Crash diagnostics may include crash stack traces, relevant app state
+          at the time of a crash, app version, build type, device model,
+          operating system version, network connection type, a Crashlytics
+          installation UUID, and a Firebase installation ID.
+        </p>
+        <p>
+          We do not intentionally attach vehicle registration numbers,
+          inspection notes, photos, PDF content, driver details, email
+          addresses, or custom user IDs to crash reports.
         </p>
 
         <h2>Permissions</h2>
@@ -95,13 +121,23 @@
         <h2>Data Sharing</h2>
         <p>
           We do not sell personal data. Data leaves your device only when you
-          explicitly choose to export/share it using device or third-party apps.
+          explicitly choose to export/share it using device or third-party apps,
+          or when crash diagnostics are sent to Firebase Crashlytics for crash
+          reporting. Crash diagnostics are used to monitor app stability,
+          diagnose crashes, and improve reliability, not for advertising.
         </p>
 
         <h2>Data Retention and Deletion</h2>
         <p>
           Your data remains on your device until you delete records in the app
           or uninstall the app. You control retention locally.
+        </p>
+        <p>
+          Crash diagnostics are retained by Firebase according to Firebase
+          Crashlytics retention practices. Firebase states that Crashlytics
+          keeps crash stack traces, extracted minidump data, and associated
+          identifiers for 90 days before starting the process of removing them
+          from live and backup systems.
         </p>
 
         <h2>Children</h2>
@@ -132,10 +168,13 @@
 
         <h2>Contact</h2>
         <p>
-          For privacy questions, open an issue at
+          For privacy questions, email
+          <a href="mailto:wez.wilson@wwrs.co.uk">wez.wilson@wwrs.co.uk</a>.
+          You may also open a public issue at
           <a href="https://github.com/wezzer49/truck_check_docs/issues"
             >github.com/wezzer49/truck_check_docs/issues</a
-          >.
+          >, but do not include personal, vehicle, driver, or inspection details
+          in a public issue.
         </p>
       </article>
     </main>
